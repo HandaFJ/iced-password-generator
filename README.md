@@ -1,5 +1,7 @@
 # パスワード生成ツール (Password Generator)
 
+<img width="1744" height="2008" alt="app" src="https://github.com/user-attachments/assets/be027744-539a-4a46-b8dd-e153b23252ba" />
+
 Rust と GUI フレームワーク **iced (v0.14)** で構築した、クロスプラットフォーム対応のデスクトップ用パスワード生成ツールです。  
 OS 標準の暗号論的擬似乱数生成器（CSPRNG）を使用し、モジュロバイアスを排除した安全なパスワードをローカル環境で生成します。
 
