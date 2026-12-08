@@ -1,0 +1,9 @@
+[package]
+name = "iced_password_generator"
+version = "0.1.0"
+edition = "2024"
+
+[dependencies]
+iced = { version = "0.14", features = ["tokio", "advanced"] }
+rand = "0.8"
+tokio = { version = "1", features = ["time"] }
